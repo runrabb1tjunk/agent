@@ -1,0 +1,18 @@
+1. faster-whisper (English medium.en model)
+From: https://huggingface.co/Systran/faster-whisper-medium.en/tree/main
+Put in: E:\whisper\faster-whisper\
+
+Download these 4 files manually:
+- config.json (2.64 kB)
+- model.bin (1.53 GB)
+- tokenizer.json (2.13 MB)
+- vocabulary.txt (422 kB)
+
+(.gitattributes and README.md are not needed.)
+
+
+2. Silero TTS (English v3_en model)
+From: https://models.silero.ai/models/tts/en/v3_en.pt
+Put in: E:\whisper\v3_en.pt
+
+(In silero_tts_server.py, then change MODEL_FILE to E:\whisper\v3_en.pt, SPEAKER to an English voice like en_0, and remove put_yo=True.)
